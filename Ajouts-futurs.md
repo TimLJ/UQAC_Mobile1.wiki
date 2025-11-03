@@ -2,4 +2,12 @@
 
 Durant les prochains jours, nous nous concentrerons sur l'implémentation des points suivants : 
 
-* Mettre un placeholder
+* Mettre un placeholder pour la maison dans l'écran principal, avec des boutons dedans pour simuler les chats et les meubles.
+* Mettre toutes les strings dans le fichier strings.xml pour plus de propreté.
+* Dessiner tous les dessins qui seront utilisés dans le jeu et mettre au propre l'interface utilisateur.
+* Implémenter l'utilisation du GPS pour calculer une distance parcourue
+* Finaliser la page de marche : faire en sorte que le joueur reçoive des pièces en fonction de la distance parcourue.
+* Mettre en place un système de sauvegarde des données
+* Implémenter les boutons d'actions avec un chat
+* Faire le système de progression du jeu (gain d'exp, débloquer des meubles et des chats)
+* Implémenter la liste des chats
