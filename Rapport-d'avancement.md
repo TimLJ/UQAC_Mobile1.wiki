@@ -1,6 +1,6 @@
 # Rapport d'avancement
 
-Nous avons commencé par utiliser ... pour générer une version basique de notre application. L'intelligence artificielle n'a pas totaalement compris nos besoins mais nous a fourni une solide ébauche.
+Nous avons commencé par utiliser le plugin Firebender pour générer une version basique de notre application. L'intelligence artificielle n'a pas totaalement compris nos besoins mais nous a fourni une solide ébauche avec des fenêtres navigables et contenant les composants principaux.
 
 Ensuite, nous avons renommé les noms des classes pour qu'elles soient claires et qu'il n'y ai pas d'ambiguïté, car l'IA n'a pas très bien nommé les classes. De plus, il manque des fenêtres à l'application, et certaines classes données par l'IA portaient le nom de fenêtres non présentes.
 
