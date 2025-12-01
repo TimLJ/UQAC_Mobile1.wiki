@@ -9,16 +9,16 @@ Rissel Léa, Le Jemtel Timothée, Marecesche Maxime
 - Structure intial du projet
 - squelette de chaque page
 - header
+- Remplacer les placeholders par leurs assets
+- Faire la fonction GPS
+- Gestion de la sauvegarde
+
+- Implémenter les boutons d'actions
 
 
 ## A faire
 - Finaliser les fonctions de la page d'accueil
 - Mettre les String dans le /values/strings.xml
-- Faire les assets
-- Remplacer les placeholders par leurs assets
-- Faire la fonction GPS
-- Gestion de la sauvegarde
-- Implémenter les boutons d'actions
 
 ## Evolution par rapport à la présntation initiale
-Pas de changements pour l'instant par rapport à la maquette montrés
+Pas de changements pour l'instant par rapport à la maquette montrée
