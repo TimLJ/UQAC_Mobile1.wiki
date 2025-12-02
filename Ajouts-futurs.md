@@ -11,3 +11,14 @@ Durant les prochains jours, nous nous concentrerons sur l'implémentation des po
 * Implémenter les boutons d'actions avec un chat
 * Faire le système de progression du jeu (gain d'exp, débloquer des meubles et des chats)
 * Implémenter la liste des chats
+
+
+Update : 02/12/2025
+
+Suite au derniers changements, voici ce qu'il nous reste à faire : 
+
+* Mettre les boutons pour simuler les chats et les meubles
+* Mettre tous les strings statiques dans le fichier strings.xml pour plus de propreté.
+* Faire en sorte que le GPS soit plus précis
+* Finaliser la gestion de la base de donnée
+* Faire le système de progression du jeu
