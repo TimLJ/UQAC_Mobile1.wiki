@@ -12,8 +12,8 @@ Rissel Léa, Le Jemtel Timothée, Marecesche Maxime
 - Remplacer les placeholders par leurs assets
 - Faire la fonction GPS
 - Gestion de la sauvegarde
-
 - Implémenter les boutons d'actions
+- Polish appli
 
 
 ## A faire
@@ -22,6 +22,10 @@ Rissel Léa, Le Jemtel Timothée, Marecesche Maxime
 - Pouvoir choisir un chat lors de la balade (a voir selon temps)
 - miaulements/ ronron lors des caresses?
 - Refactoring le code
+- Faire augmenter l'affection en s occupant du chat
+- Faire qu'il se salisse -> baisser propreté et amusement aju fil des jours
+-> si trop bas baisser affection
+- Adapter UI à chaque écran (bouge un peu)
 
 ## Evolution par rapport à la présentation initiale
 Pas de changements pour l'instant par rapport à la maquette montrée
