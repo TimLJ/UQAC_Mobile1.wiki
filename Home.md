@@ -19,6 +19,8 @@ Rissel Léa, Le Jemtel Timothée, Marecesche Maxime
 ## A faire
 - Finaliser les fonctions de la page d'accueil
 - Mettre les String dans le /values/strings.xml
+- Pouvoir choisir un chat lors de la balade (a voir selon temps)
+- miaulements/ ronron lors des caresses?
 
 ## Evolution par rapport à la présentation initiale
 Pas de changements pour l'instant par rapport à la maquette montrée
