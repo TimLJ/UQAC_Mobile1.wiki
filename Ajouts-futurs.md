@@ -18,6 +18,7 @@ Update : 02/12/2025
 Suite au derniers changements, voici ce qu'il nous reste à faire : 
 
 * Mettre les boutons pour simuler les chats et les meubles
+* Implémenter un zoom dans le menu principal qui fait disparaitre la maison et fait apparaitre l'intérieur
 * Mettre tous les strings statiques dans le fichier strings.xml pour plus de propreté.
 * Faire en sorte que le GPS soit plus précis
 * Finaliser la gestion de la base de donnée
