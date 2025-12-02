@@ -20,5 +20,5 @@ Rissel Léa, Le Jemtel Timothée, Marecesche Maxime
 - Finaliser les fonctions de la page d'accueil
 - Mettre les String dans le /values/strings.xml
 
-## Evolution par rapport à la présntation initiale
+## Evolution par rapport à la présentation initiale
 Pas de changements pour l'instant par rapport à la maquette montrée
