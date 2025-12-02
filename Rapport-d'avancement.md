@@ -8,6 +8,16 @@ Puis, nous avons fait le header de l'application, tout en réorganisant la struc
 
 Enfin, nous avons fait la fenêtre manquante d'interaction avec un chat. Cette fenêtre comporte une image de chat, et des boutons qui feront diverses actions pour interagir avec le chat.
 
+Update : 02/12/2025
+
+Nous avons implémenté la fonctionnalité GPS, bien que peu précise, qui permet de tester la gestion du gain de pièces en fonction de la distance parcourue.
+
+Nous avons également implémenté une base de données afin d'enregistrer diverses données telles que les différents chats, leur bonheur, etc...
+
+Nous avons aussi implémenté les actions "Jouer", "Laver" et "Caresser" pour un chat.
+
+Enfin, nous avons changé l'interface pour qu'elle corresponde plus au résultat final recherché.
+
 # Modifications
 
 Nous avons ajouté un écran de fin de ballade qui résume la distance parcourue ainsi que le nombre de pièces gagnées. 
