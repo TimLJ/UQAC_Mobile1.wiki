@@ -27,6 +27,8 @@ Suite au derniers changements, voici ce qu'il nous reste à faire :
 
 Update : 15/12/2025
 
+L'application actuelle étant le rendu final, les ajouts ci-dessous sont des points d'améliorations, si l'on décide de continuer à développer cette application : 
+
 * Faire en sorte de ne pouvoir quitter les cations de chats qu'en appuyant sur le bouton "terminer", car les succès ne fonctionnent que comme ça.
 * Mettre une pop up quand le joueur débloque un succès.
 * Rendre le capteur plus précis.
