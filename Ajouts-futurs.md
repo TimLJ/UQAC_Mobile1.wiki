@@ -27,10 +27,11 @@ Suite au derniers changements, voici ce qu'il nous reste à faire :
 
 Update : 15/12/2025
 
-
-
 * Faire en sorte de ne pouvoir quitter les cations de chats qu'en appuyant sur le bouton "terminer", car les succès ne fonctionnent que comme ça.
 * Mettre une pop up quand le joueur débloque un succès.
 * Rendre le capteur plus précis.
 * Ne pouvoir quitter la balade qu'avec le bouton "Stop", pas avec la flèche retour du téléphone.
 * Empêcher la rotation de l'écran à l'horizontal
+* Ajouter de la musique
+* Pouvoir accéder à l'intérieur de la maison
+* Ajouter des objets à mettre dans la maison et revoir le système d'achat.
