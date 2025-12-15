@@ -35,3 +35,6 @@ Update : 15/12/2025
 * Ajouter de la musique
 * Pouvoir accéder à l'intérieur de la maison
 * Ajouter des objets à mettre dans la maison et revoir le système d'achat.
+* Faire en sorte de choisir un chat lors de la balade, ce chat gagne du bonheur à la fin de la balade.
+* Ajouter des animations
+
