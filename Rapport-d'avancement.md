@@ -24,7 +24,7 @@ Nous avons lié à la base de donnée l'expérience que gagne l'utilisateur en d
 Le magasin est maintenant fonctionnel, il est possible d'y acheter des chats.
 Certains chats ne peuvent pas être achetés avant que le joueur n'atteigne un certain niveau.
 La bar d'expérience change en fonction de l'expérience de l'utilisateur. Le niveau également.
-Nous avons
+Nous avons également ajouté des sons dans les actions d'interactions avec les chats.
 
 # Modifications
 
