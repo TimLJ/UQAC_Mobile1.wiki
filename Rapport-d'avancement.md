@@ -8,15 +8,23 @@ Puis, nous avons fait le header de l'application, tout en réorganisant la struc
 
 Enfin, nous avons fait la fenêtre manquante d'interaction avec un chat. Cette fenêtre comporte une image de chat, et des boutons qui feront diverses actions pour interagir avec le chat.
 
+
 Update : 02/12/2025
 
 Nous avons implémenté la fonctionnalité GPS, bien que peu précise, qui permet de tester la gestion du gain de pièces en fonction de la distance parcourue.
-
 Nous avons également implémenté une base de données afin d'enregistrer diverses données telles que les différents chats, leur bonheur, etc...
-
 Nous avons aussi implémenté les actions "Jouer", "Laver" et "Caresser" pour un chat.
-
 Enfin, nous avons changé l'interface pour qu'elle corresponde plus au résultat final recherché.
+
+
+Update : 15/12/2025
+
+Pour cette version finale, nous avons réglé le problème du GPS qui ne fonctionnait pas tout le temps. Maintenant il est activé dès qu'on lance l'activité "Marche".
+Nous avons lié à la base de donnée l'expérience que gagne l'utilisateur en débloquant des succès.
+Le magasin est maintenant fonctionnel, il est possible d'y acheter des chats.
+Certains chats ne peuvent pas être achetés avant que le joueur n'atteigne un certain niveau.
+La bar d'expérience change en fonction de l'expérience de l'utilisateur. Le niveau également.
+Nous avons
 
 # Modifications
 
