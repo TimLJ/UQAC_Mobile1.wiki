@@ -18,20 +18,14 @@ Rissel Léa, Le Jemtel Timothée, Marecesche Maxime
 - Faire qu'il se salisse -> baisser propreté et amusement aju fil des jours
 -> si trop bas baisser affection
 - Polish appli
-
-
-## A faire
 - Finaliser les fonctions de la page d'accueil
 - Pouvoir choisir un chat lors de la balade (a voir selon temps)
 - bouton succès plus visible et pas dans barre
-
-- Têtes chats à mettre ds listeCat et shop
+- chats mis ds listeCat et shop
 - D'autres types de chats
-
-- Mettre les String dans le /values/strings.xml
 - Refactoring le code
-- Adapter UI à chaque écran (bouge un peu)
+- Adapter UI à chaque écran
 
 ## Evolution par rapport à la présentation initiale
 - Ajout bouton succès suite  aux tests utilisateurs
--Decision de simplifier l'appli en enlevant les obkets et permettre d'acheter directement les chats
+- Decision de simplifier l'appli en enlevant les objets et permettre d'acheter directement les chats
