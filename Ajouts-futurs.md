@@ -23,3 +23,10 @@ Suite au derniers changements, voici ce qu'il nous reste à faire :
 * Faire en sorte que le GPS soit plus précis
 * Finaliser la gestion de la base de donnée
 * Faire le système de progression du jeu
+
+
+Update : 15/12/2025
+
+* Faire en sorte de ne pouvoir quitter les cations de chats qu'en appuyant sur le bouton "terminer", car les succès ne fonctionnent que comme ça.
+* Mettre une pop up quand le joueur débloque un succès.
+* Rendre le capteur plus précis.
