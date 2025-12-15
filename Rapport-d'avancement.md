@@ -29,3 +29,4 @@ Nous avons également ajouté des sons dans les actions d'interactions avec les 
 # Modifications
 
 Nous avons ajouté un écran de fin de ballade qui résume la distance parcourue ainsi que le nombre de pièces gagnées. 
+Decision de simplifier l'application en enlevant les objets et permettre d'acheter directement les chats
